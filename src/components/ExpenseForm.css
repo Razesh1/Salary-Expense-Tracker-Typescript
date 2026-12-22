@@ -1,0 +1,117 @@
+/* Main Expense Form Card */
+
+.expense-form-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  max-width: 500px;
+    margin: 25px auto;
+}
+
+/* Form Header */
+
+.expense-form-header {
+  margin-bottom: 22px;
+}
+
+.expense-form-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.expense-form-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Form Layout */
+
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Input Groups */
+
+.expense-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expense-input-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Input and Select Fields */
+
+.expense-input-group input,
+.expense-input-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #1f2937;
+  background-color: #ffffff;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.expense-input-group input:focus,
+.expense-input-group select:focus {
+  border-color: #2563eb;
+}
+
+/* Placeholder */
+
+.expense-input-group input::placeholder {
+  color: #9ca3af;
+}
+
+/* Validation Error */
+
+.form-error {
+  color: #dc2626;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Add Expense Button */
+
+.expense-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.expense-form button:hover {
+  background-color: #1d4ed8;
+}
+
+.expense-form button:active {
+  transform: scale(0.99);
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .expense-form-card {
+    padding: 18px;
+    max-width: 100%;
+  }
+}

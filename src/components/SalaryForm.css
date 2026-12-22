@@ -1,0 +1,110 @@
+.salary-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 25px auto;
+}
+
+/* Salary Header */
+
+.salary-header {
+  margin-bottom: 22px;
+}
+
+.salary-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.salary-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Salary Form */
+
+.salary-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.salary-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.salary-input-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.salary-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.salary-input:focus {
+  border-color: #2563eb;
+}
+
+/* Validation Error */
+
+.form-error {
+  color: #dc2626;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Save Button */
+
+.salary-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.salary-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Salary Preview */
+
+.salary-preview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 14px;
+  background-color: #f8fafc;
+  border-radius: 6px;
+}
+
+.salary-preview span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.salary-preview strong {
+  font-size: 16px;
+  color: #1f2937;
+}

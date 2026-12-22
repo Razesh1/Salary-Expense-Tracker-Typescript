@@ -1,0 +1,270 @@
+/* =================================
+   Main Expense List Card
+================================= */
+
+.expense-list-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: 25px auto;
+}
+
+
+/* =================================
+   Expense List Header
+================================= */
+
+.expense-list-header {
+  margin-bottom: 22px;
+}
+
+.expense-list-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.expense-list-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* =================================
+   Empty Expenses Message
+================================= */
+
+.empty-expenses {
+  text-align: center;
+  padding: 30px 15px;
+  color: #9ca3af;
+  font-size: 14px;
+  background-color: #f8fafc;
+  border-radius: 8px;
+}
+
+
+/* =================================
+   Expense Items Container
+================================= */
+
+.expense-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+/* =================================
+   Individual Expense Item
+================================= */
+
+.expense-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.expense-item:hover {
+  background-color: #f1f5f9;
+}
+
+
+/* =================================
+   Normal Expense Information
+================================= */
+
+.expense-item-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+.expense-item-info h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.expense-item-info p {
+  font-size: 13px;
+  color: #2563eb;
+  background-color: #dbeafe;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.expense-item-info p:nth-of-type(2) {
+  background-color: transparent;
+  color: #dc2626;
+  font-size: 15px;
+  font-weight: 600;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+
+/* =================================
+   Normal View Buttons
+================================= */
+
+.expense-item-info button {
+  padding: 8px 13px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Edit Button */
+
+.expense-item-info button:first-of-type {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.expense-item-info button:first-of-type:hover {
+  background-color: #bfdbfe;
+}
+
+/* Delete Button */
+
+.expense-item-info button:last-of-type {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.expense-item-info button:last-of-type:hover {
+  background-color: #fecaca;
+}
+
+
+/* =================================
+   Edit Expense Form
+================================= */
+
+.expense-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+
+/* Edit Input Fields */
+
+.expense-edit-form input,
+.expense-edit-form select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+
+/* Input Focus */
+
+.expense-edit-form input:focus,
+.expense-edit-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+
+/* =================================
+   Edit Form Validation Error
+================================= */
+
+.expense-edit-form .form-error {
+  color: #dc2626;
+  font-size: 13px;
+  margin: 0;
+}
+
+
+/* =================================
+   Edit Form Buttons
+================================= */
+
+.expense-edit-form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Save Changes Button */
+
+.expense-edit-form button:first-of-type {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.expense-edit-form button:first-of-type:hover {
+  background-color: #1d4ed8;
+}
+
+/* Cancel Button */
+
+.expense-edit-form button:last-of-type {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.expense-edit-form button:last-of-type:hover {
+  background-color: #d1d5db;
+}
+
+
+/* =================================
+   Responsive Design
+================================= */
+
+@media (max-width: 600px) {
+
+  .expense-list-card {
+    padding: 18px;
+    max-width: 100%;
+  }
+
+  .expense-item {
+    padding: 12px;
+  }
+
+  .expense-item-info {
+    gap: 9px;
+  }
+
+  .expense-item-info p:nth-of-type(2) {
+    margin-left: 0;
+  }
+
+  .expense-item-info button {
+    padding: 8px 11px;
+  }
+
+}

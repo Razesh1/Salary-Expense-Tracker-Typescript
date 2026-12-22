@@ -1,0 +1,10 @@
+.app {
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.main-content {
+  max-width: 1200px;
+  width: calc(100% - 40px);
+  margin: 35px auto;
+}

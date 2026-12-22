@@ -1,0 +1,251 @@
+/* =================================
+   Main Summary Container
+================================= */
+
+.summary-container {
+  max-width: 70%;
+  margin: 0 auto;
+}
+
+.summary-container > h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 18px;
+}
+
+
+/* =================================
+   Summary Cards Layout
+================================= */
+
+.summary-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+
+/* =================================
+   Individual Summary Card
+================================= */
+
+.summary-item {
+  background-color: #ffffff;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.summary-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =================================
+   Summary Card Heading
+================================= */
+
+.summary-item h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+
+/* =================================
+   Summary Amount
+================================= */
+
+.summary-item p {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+  overflow-wrap: anywhere;
+}
+
+
+/* =================================
+   Individual Card Colors
+================================= */
+
+/* Monthly Salary */
+
+.summary-item:nth-child(1) {
+  border-left: 4px solid #2563eb;
+}
+
+.summary-item:nth-child(1) p {
+  color: #2563eb;
+}
+
+
+/* Total Expenses */
+
+.summary-item:nth-child(2) {
+  border-left: 4px solid #dc2626;
+}
+
+.summary-item:nth-child(2) p {
+  color: #dc2626;
+}
+
+
+/* Remaining Salary */
+
+.summary-item:nth-child(3) {
+  border-left: 4px solid #16a34a;
+}
+
+.summary-item:nth-child(3) p {
+  color: #16a34a;
+}
+
+
+/* =================================
+   Responsive Design
+================================= */
+
+@media (max-width: 768px) {
+  .summary-card {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .summary-item:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary-card {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-item:last-child {
+    grid-column: span 1;
+  }
+
+  .summary-item {
+    padding: 18px;
+  }
+
+  .summary-item p {
+    font-size: 21px;
+  }
+}
+
+/* Category Breakdown */
+
+.category-breakdown {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.category-breakdown h3,
+.salary-progress-section h3 {
+  font-size: 17px;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.category-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.category-info span {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.category-info strong {
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.category-progress,
+.salary-progress {
+  width: 100%;
+  height: 9px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.category-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+
+/* Salary Usage */
+
+.salary-progress-section {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.salary-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.salary-progress-header h3 {
+  margin-bottom: 0;
+}
+
+.salary-progress-header strong {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.salary-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.salary-progress-section > p {
+  margin-top: 12px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .category-breakdown,
+  .salary-progress-section {
+    padding: 18px;
+  }
+}
