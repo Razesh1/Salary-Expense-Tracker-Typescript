@@ -1,16 +1,102 @@
-# React + Vite
+# Salary Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based salary and expense tracking application built with React, TypeScript, and Vite. It helps users manage their monthly salary, record expenses, and monitor their remaining balance.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Salary Expense Tracker](https://salary-tracker-amber.vercel.app/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Monthly Salary Management:** Add and manage salary information for individual months.
+- **Expense Management:** Add, edit, and delete expenses.
+- **Expense Categorization:** Organize expenses into categories such as Food, Transport, Utilities, Entertainment, Health, and Other.
+- **Monthly Expense Tracking:** Navigate between months and view expenses for each selected month.
+- **Financial Summary:** Calculate total expenses and remaining salary automatically.
+- **Category-wise Breakdown:** View spending distribution across expense categories.
+- **Persistent Storage:** Save salary and expense information using browser LocalStorage.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- TypeScript
+- JavaScript
+- Vite
+- CSS
+- HTML
+- Browser LocalStorage
+
+## Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd YOUR_PROJECT_DIRECTORY
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates the production build |
+| `npm run lint` | Checks code quality using ESLint |
+| `npm run typecheck` | Checks TypeScript types |
+| `npm run preview` | Previews the production build locally |
+
+## Data Storage
+
+The application currently uses browser LocalStorage to persist salary and expense records.
+
+Data is stored locally in the user's browser and is not synchronized across different devices or browsers.
+
+## Deployment
+
+The application is deployed using Vercel.
+
+Live URL: https://salary-tracker-amber.vercel.app/
+
+## Future Improvements
+
+- Backend integration using Node.js and Express.js.
+- PostgreSQL database integration.
+- User authentication and authorization.
+- Cloud-based data persistence.
+- Expense search, filtering, and pagination.
+- Automated testing.
+
+## Author
+
+**Rajesh Thapa**
+
+GitHub: [Razesh1](https://github.com/Razesh1)
